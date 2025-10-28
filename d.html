@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <img src="capture.png" alt="Capture d écran">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maissa - Développeur Frontend Créatif</title>
+    <meta name="description" content="Portfolio de Maissa, développeur frontend créatif spécialisé dans la création d'expériences digitales exceptionnelles" />
+    <meta name="author" content="Maissa" />
+
+    <meta property="og:title" content="Maissa - Développeur Frontend Créatif" />
+    <meta property="og:description" content="Portfolio de Maissa, développeur frontend créatif spécialisé dans la création d'expériences digitales exceptionnelles" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@lovable_dev" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" /> 
+    <style>
+    /* Reset rapide */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f0f4ff, #ffffff);
+      color: #111827;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 2rem;
+      max-width: 700px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      color: #2563EB;
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      margin-bottom: 2rem;
+      color: #374151;
+    }
+
+    .hero button {
+      background-color: #2563EB;
+      color: white;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      font-size: 1rem;
+      border-radius: 0.5rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .hero button:hover {
+      background-color: #1D4ED8;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <section class="hero">
+    <h1>Maïssa</h1>
+    <p>Développeuse Frontend créative spécialisée dans la création d'expériences digitales uniques</p>
+    <button onclick="alert('Rediriger vers les projets')">View My Projects</button>
+  </section>
+  </body>
+</html>
+
+  
